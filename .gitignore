@@ -30,3 +30,8 @@ dist-ssr
 *.sln
 *.sw?
 config.bat
+
+# Local environment files hold secrets; never commit them
+.env
+.env.*
+!.env.example
